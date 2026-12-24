@@ -1,0 +1,91 @@
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_auto has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_copyright has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_core has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_cppcheck has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_cpplint has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_definitions has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_dependencies has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_include_directories has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_interfaces has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_libraries has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_link_flags has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_export_targets has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_flake8 has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_gen_version_h has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_gmock has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_gtest has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_include_directories has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_libraries has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_lint_cmake has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_pep257 has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_pytest has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_python has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_target_dependencies has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_test has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_uncrustify has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_version has been updated to a new version. local: 1.3.14 < latest: 1.3.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cmake_xmllint has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_copyright has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cppcheck has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_cpplint has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_flake8 has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_lint has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_lint_auto has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_lint_cmake has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_lint_common has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_pep257 has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_uncrustify has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ament_xmllint has been updated to a new version. local: 0.12.15 < latest: 0.12.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: launch has been updated to a new version. local: 1.0.15 < latest: 1.0.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: launch_testing has been updated to a new version. local: 1.0.15 < latest: 1.0.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: launch_testing_ament_cmake has been updated to a new version. local: 1.0.15 < latest: 1.0.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: launch_xml has been updated to a new version. local: 1.0.15 < latest: 1.0.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: launch_yaml has been updated to a new version. local: 1.0.15 < latest: 1.0.16
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rcl has been updated to a new version. local: 5.3.13 < latest: 5.3.14
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rcl_action has been updated to a new version. local: 5.3.13 < latest: 5.3.14
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rcl_lifecycle has been updated to a new version. local: 5.3.13 < latest: 5.3.14
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rcl_yaml_param_parser has been updated to a new version. local: 5.3.13 < latest: 5.3.14
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rclcpp has been updated to a new version. local: 16.0.21 < latest: 16.0.23
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rclcpp_action has been updated to a new version. local: 16.0.21 < latest: 16.0.23
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rclcpp_components has been updated to a new version. local: 16.0.21 < latest: 16.0.23
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rclcpp_lifecycle has been updated to a new version. local: 16.0.21 < latest: 16.0.23
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rcutils has been updated to a new version. local: 5.1.10 < latest: 5.1.11
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rmw_fastrtps_cpp has been updated to a new version. local: 6.2.10 < latest: 6.2.11
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rmw_fastrtps_shared_cpp has been updated to a new version. local: 6.2.10 < latest: 6.2.11
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rmw_implementation has been updated to a new version. local: 2.8.5 < latest: 2.8.6
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2action has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2cli has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2component has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2doctor has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2interface has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2lifecycle has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2multicast has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2node has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2param has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2pkg has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2run has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2service has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: ros2topic has been updated to a new version. local: 0.18.20 < latest: 0.18.21
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rosidl_runtime_py has been updated to a new version. local: 0.9.3 < latest: 0.9.4
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz2 has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz_assimp_vendor has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz_common has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz_default_plugins has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz_ogre_vendor has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 112: UserWarning: rviz_rendering has been updated to a new version. local: 11.2.29 < latest: 11.2.30
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/package.py: 124: UserWarning: Cannot find the latest versions of packages:  turtle_artist artist_interfaces
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /distance_travelled.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /draw_shape/_action/feedback.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /draw_shape/_action/status.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /shape_error.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 45: UserWarning: Subscriber without publisher detected on /tf_static.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle1/color_sensor.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle1/rotate_absolute/_action/feedback.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle1/rotate_absolute/_action/status.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle2/color_sensor.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle2/rotate_absolute/_action/feedback.
+/opt/ros/humble/lib/python3.10/site-packages/ros2doctor/api/topic.py: 42: UserWarning: Publisher without subscriber detected on /turtle2/rotate_absolute/_action/status.
+
+All 5 checks passed
+
