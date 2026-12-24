@@ -4,7 +4,7 @@ A square or triangle starts as one action goal. Four Python nodes control two tu
 
 ## Run evidence
 
-[ROS doctor output](evidence/doctor.txt) · [Recorded square run](bags/square)
+[Watch or download the demo](evidence/demo.mp4) · [ROS doctor output](evidence/doctor.txt) · [Recorded square run](bags/square)
 
 ### ROS graph
 
