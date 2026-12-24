@@ -1,0 +1,10 @@
+shape_server:
+  ros__parameters:
+    linear_speed: 1.0
+    angular_speed: 2.5
+    pen_r: 255
+    pen_g: 255
+    pen_b: 255
+follower:
+  ros__parameters:
+    standoff: 1.25
